@@ -1,0 +1,43 @@
+.darkbg, .footer {
+    background-color: #1F2937;
+}
+
+.box, button {
+    background-color:#3882F6 ;
+    color: white;
+}
+
+.quote{
+    background-color: #E5E7EB;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto";
+}
+
+.header{
+    flex: 1;
+    display: flex;
+}
+
+logo{
+    margin-right: auto;
+}
+
+.section1{
+    flex: 1;
+    display: flex;
+}
+
+.section2{
+    flex: 1;
+    display: flex;
+}
+
+.footer{
+    flex: 1;
+}
