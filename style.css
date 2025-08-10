@@ -24,20 +24,58 @@ body{
     display: flex;
 }
 
+
 logo{
     margin-right: auto;
+    font-family: 24px;
 }
 
 .section1{
     flex: 1;
     display: flex;
+    justify-content: space-around;
+}
+
+.section1 .text h1{
+    font-size: 48px;
+}
+
+.section1 .text p{
+    font-size: 18px;
 }
 
 .section2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section2 .imgContainers {
     flex: 1;
     display: flex;
+    gap: 25px;
+}
+
+.section2 .infoText {
+    flex: 1;
+    display: flex;
+    gap: 25px;
+}
+
+.section2 p{
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 150px ;
+    
+}
+
+.quote {
+    font-size: 36px;
+    justify-items: center;
 }
 
 .footer{
     flex: 1;
+    margin-top: auto;
 }
